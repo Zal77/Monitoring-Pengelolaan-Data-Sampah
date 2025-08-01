@@ -1,3 +1,3 @@
-# aplikasi_pemrosesan_data_sampah
+# aplikasi_pengelolaan_data_sampah
 
 A new Flutter project.
